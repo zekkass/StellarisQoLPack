@@ -1,0 +1,57 @@
+Stellaris QoL Pack (스텔라리스 편의 기능 묶음팩)
+==============================================
+
+This package is an unofficial fan-made modification ("mod") for Stellaris.
+It is not made, endorsed or supported by Paradox Interactive.
+Stellaris and Paradox Interactive are trademarks of Paradox Interactive AB.
+
+The package has three kinds of content, under different terms.
+
+1. Our own code and assets — MIT License
+----------------------------------------
+Covers: the installer program (StellarisQoLPack.exe) and its source, the build
+templates tool (BuildTemplates.exe) and its source, the patch DLL source
+(source/dll_pub) and the DLL built from it, the build and generator scripts, and
+the mod scripts, localisation and pictures that we wrote ourselves, except the
+parts listed in section 2.
+
+MIT License
+
+Copyright (c) 2026 The Stellaris QoL Pack authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. Parts based on Stellaris game files — NOT under the MIT License
+-------------------------------------------------------------------
+Some mod files are edited copies of, or are generated from, files of the base
+game Stellaris (for example interface .gui files, the galaxy dust and hyperlane
+shaders, terra_incognita.fxh, and star names built from the base game's star
+name list). The original game content belongs to Paradox Interactive. These
+parts are shared only as a mod for owners of Stellaris, under Paradox
+Interactive's terms for user-made content, and may not be sold or used outside
+Stellaris. The DLL works with the game's own code in memory; it contains no
+game code.
+
+3. Third-party software — their own licenses
+--------------------------------------------
+Neutralinojs and sql.js (with SQLite and Emscripten runtime code) are included
+under their own licenses. See THIRD_PARTY_NOTICES.txt and the licenses folder.
+
+You must own Stellaris to use this package. Use at your own risk; keep backups
+of your saves.

@@ -1,0 +1,38 @@
+Third-party notices — Stellaris QoL Pack
+=====================================
+
+This package includes the following third-party software. Each keeps its own
+license; the full texts are in the licenses folder.
+
+1. Neutralinojs 6.10.0 (binary and client library neutralino.js)
+   Used in: StellarisQoLPack.exe, build_templates_tool/BuildTemplates.exe
+   License: MIT — Copyright (c) 2021-2025 Neutralinojs and contributors.
+   Neutralinojs itself bundles other open-source components (MIT, Boost
+   Software License 1.0, CC0 and others); their notices are reproduced in
+   licenses/Neutralinojs_LICENSE.txt (also build_templates_tool/licenses/).
+   https://github.com/neutralinojs/neutralinojs
+
+2. sql.js (sql-wasm.js, sql-wasm.wasm)
+   Used in: source/app/src/vendor only (the personal 'full' build; not in the
+   public StellarisQoLPack.exe)
+   License: MIT — Copyright (c) 2017 sql.js authors. See licenses/sqljs_LICENSE.txt.
+   https://github.com/sql-js/sql.js
+
+3. SQLite 3.54.1 (compiled into sql-wasm.wasm)
+   License: public domain. https://sqlite.org/copyright.html
+
+4. Emscripten runtime code (generated into sql-wasm.js / sql-wasm.wasm)
+   License: MIT or University of Illinois/NCSA Open Source License —
+   Copyright (c) 2010-2014 Emscripten authors. See licenses/Emscripten_LICENSE.txt.
+   https://github.com/emscripten-core/emscripten
+
+5. GCC runtime support (libgcc, linked statically into the patch DLL by MinGW-w64)
+   Covered by the GCC Runtime Library Exception; no notice is required, listed
+   here for completeness. The DLL otherwise uses only Windows system libraries
+   (kernel32, msvcrt, shell32).
+
+Not included: Stellaris-Perf-Accelerator (MIT) is mentioned in the readme as an
+optional separate download; no part of it is in this package.
+
+Game content: Stellaris, its files and its trademarks belong to Paradox
+Interactive AB. See LICENSE section 2.
